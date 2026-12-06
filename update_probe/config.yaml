@@ -1,5 +1,5 @@
 name: Isolated HA Update Probe
-version: "0.1.0"
+version: "0.1.1"
 slug: isolated_ha_update_probe
 description: Version verification only - no device access
 arch:
